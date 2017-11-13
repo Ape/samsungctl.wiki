@@ -6,7 +6,7 @@
 | Series D      | Yes           | Legacy  |              |
 | Series F      | Yes           | Legacy  |              |
 | Series K      | Yes           | Socket  | Tizen        |
-| Series H      | `No`          | Pin     | Tizen        |
+| Series H      | `No`          | Pin     |              |
 | Series J      | `No`          | Pin     | Tizen        |
 
 Tizen support started in ~2015, of which the pin/encryption came later
