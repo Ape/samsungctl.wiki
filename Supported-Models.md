@@ -9,7 +9,7 @@
 | Series H      | No            | Pin     |              | 2014 |
 | Series J      | No            | Pin     | Tizen        | 2015 |
 | Series K      | Yes           | Socket  | Tizen        | 2016 |
-| Series M/Qled | No            | ??      | Tizen        | 2017 |
+| Series M/Qled | Yes           | Socket  | Tizen        | 2017 |
 
 Tizen support started in ~2015, of which the pin/encryption came later
 ## Modes
