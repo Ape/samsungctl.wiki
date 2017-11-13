@@ -1,13 +1,15 @@
 # Supported models
 
-| Models        | Supported     | Mode    | Samsung o.s. |
-| :-----------: |:-------------:| :------:|:------------:|
-| Series C      | Yes           | Legacy  |              |
-| Series D      | Yes           | Legacy  |              |
-| Series F      | Yes           | Legacy  |              |
-| Series H      | No            | Pin     |              |
-| Series J      | No            | Pin     | Tizen        |
-| Series K      | Yes           | Socket  | Tizen        |
+| Models        | Supported     | Mode    | Samsung o.s. | Year |
+| :-----------: |:-------------:| :------:|:------------:|:----:|
+| Series C      | Yes           | Legacy  |              | 2010 |
+| Series D      | Yes           | Legacy  |              | 2011 |
+| Series E(S/H) | Yes?          | Legacy  |              | 2012 |
+| Series F      | Yes           | Legacy  |              | 2013 |
+| Series H      | No            | Pin     |              | 2014 |
+| Series J      | No            | Pin     | Tizen        | 2015 |
+| Series K      | Yes           | Socket  | Tizen        | 2016 |
+| Series M/Qled | No            | ??      | Tizen        | 2017 |
 
 Tizen support started in ~2015, of which the pin/encryption came later
 ## Modes
