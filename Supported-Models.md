@@ -4,7 +4,7 @@
 | :-----------: |:-------------:| :------:|:------------:|:----:|
 | Series C      | Yes           | Legacy  |              | 2010 |
 | Series D      | Yes           | Legacy  |              | 2011 |
-| Series E(S/H) | Yes?          | Legacy  |              | 2012 |
+| Series E(S/H) | Yes           | Legacy  |              | 2012 |
 | Series F      | Yes           | Legacy  |              | 2013 |
 | Series H      | No            | Pin     |              | 2014 |
 | Series J      | No            | Pin     | Tizen        | 2015 |
